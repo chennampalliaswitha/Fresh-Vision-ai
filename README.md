@@ -4,7 +4,7 @@ FreshVision AI is an image-based food quality inspection web application that id
 
 ## Live Application
 
-- **Frontend URL:** [https://ais-pre-lmmvvgj4ozyxpagrbmfa25-119577508467.asia-east1.run.app](https://ais-pre-lmmvvgj4ozyxpagrbmfa25-119577508467.asia-east1.run.app)
+- **Frontend URL:https://freshvision-ai-6026.ai.studio/
 
 > **Note:** Make sure the app is published from the Publish panel so the shared URL remains up to date with the latest build.
 
